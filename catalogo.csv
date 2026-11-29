@@ -1,0 +1,121 @@
+nombre,marca,categoria,precio,descripcion
+Galaxy A16 128 GB,Samsung,móviles,179,Móvil económico con pantalla grande AMOLED y muchos años de actualizaciones ideal para un primer smartphone
+Galaxy A26 5G 128 GB,Samsung,móviles,279,Móvil de gama media con 5G pantalla AMOLED de 120 Hz y resistencia al agua
+Galaxy A56 5G 256 GB,Samsung,móviles,449,Móvil de gama media alta con buena cámara pantalla AMOLED y carga rápida
+Galaxy S25 256 GB,Samsung,móviles,909,Móvil de gama alta compacto con triple cámara procesador muy potente y funciones de inteligencia artificial
+Galaxy S25 Ultra 256 GB,Samsung,móviles,1459,Móvil de gama alta con lápiz S Pen zoom óptico de largo alcance y pantalla enorme
+Galaxy Z Flip6 256 GB,Samsung,móviles,1199,Móvil plegable de tipo concha que cabe en cualquier bolsillo con pantalla exterior
+Galaxy XCover7 128 GB,Samsung,móviles,299,Móvil resistente a golpes caídas polvo y agua pensado para trabajar en obra almacén o exteriores
+iPhone 16e 128 GB,Apple,móviles,709,iPhone de entrada con procesador potente buena cámara y Face ID
+iPhone 16 128 GB,Apple,móviles,959,iPhone con cámara doble botón de control de cámara y gran autonomía
+iPhone 16 Pro 256 GB,Apple,móviles,1349,iPhone de gama alta con triple cámara teleobjetivo grabación de vídeo profesional y pantalla de 120 Hz
+Redmi 14C 128 GB,Xiaomi,móviles,119,Móvil muy barato con pantalla grande y batería de larga duración para llamadas mensajería y redes sociales
+Redmi Note 14 Pro 5G 256 GB,Xiaomi,móviles,399,Móvil de gama media con cámara de 200 megapíxeles pantalla AMOLED curva y carga rápida
+Xiaomi 15 256 GB,Xiaomi,móviles,999,Móvil de gama alta compacto con cámaras Leica y procesador de última generación
+POCO X7 Pro 256 GB,POCO,móviles,349,Móvil con procesador muy potente para su precio ideal para jugar con batería grande y carga rápida
+Pixel 9a 128 GB,Google,móviles,549,Móvil con una de las mejores cámaras de su precio Android puro y muchos años de actualizaciones
+Pixel 9 Pro 128 GB,Google,móviles,1099,Móvil de gama alta con cámara excelente teleobjetivo y funciones de inteligencia artificial de Google
+OnePlus 13 256 GB,OnePlus,móviles,999,Móvil de gama alta con carga ultrarrápida batería enorme y pantalla de gran calidad
+moto g85 5G 256 GB,Motorola,móviles,249,Móvil de gama media con pantalla curva pOLED buen sonido y Android casi sin modificar
+Phone (3a) 128 GB,Nothing,móviles,349,Móvil con diseño transparente e iluminación trasera Glyph pantalla de 120 Hz y teleobjetivo
+Doro 8100 32 GB,Doro,móviles,199,Smartphone para personas mayores con interfaz muy sencilla volumen alto botón de asistencia y base de carga
+iPad 11 pulgadas 128 GB,Apple,tablets,399,Tablet para estudiar ver series dibujar y tomar notas compatible con Apple Pencil
+iPad Air 11 pulgadas M3 128 GB,Apple,tablets,699,Tablet potente y ligera para estudiantes creativos y trabajo con teclado y lápiz
+Galaxy Tab S10 FE 128 GB,Samsung,tablets,529,Tablet con lápiz S Pen incluido y resistencia al agua para estudiar y dibujar
+Galaxy Tab A9+ 64 GB,Samsung,tablets,199,Tablet económica de 11 pulgadas para ver vídeos navegar y videollamadas en familia
+Redmi Pad Pro 128 GB,Xiaomi,tablets,299,Tablet de 12 pulgadas con pantalla de 120 Hz batería grande y altavoces cuádruples
+Tab M11 128 GB,Lenovo,tablets,199,Tablet sencilla de 11 pulgadas para niños estudiantes y uso multimedia
+MacBook Air 13 M4 16 GB 256 GB,Apple,portátiles,1199,Portátil muy ligero y silencioso sin ventilador con batería para todo el día ideal para estudiar y trabajar
+MacBook Pro 14 M4 16 GB 512 GB,Apple,portátiles,1899,Portátil profesional para edición de vídeo fotografía programación y diseño 3D con pantalla Liquid Retina XDR
+IdeaPad Slim 3 15 Ryzen 5 16 GB,Lenovo,portátiles,549,Portátil para estudiar ofimática y navegar con buena relación calidad precio
+LOQ 15 RTX 4050,Lenovo,portátiles,899,Portátil gaming de entrada para jugar a juegos actuales en 1080p con buena refrigeración
+Legion 5 RTX 4060,Lenovo,portátiles,1299,Portátil gaming potente con pantalla de alta frecuencia y teclado cómodo para jugar y crear contenido
+ROG Strix G16 RTX 4070,ASUS,portátiles,1799,Portátil gaming de gama alta para juegos exigentes streaming y renderizado
+TUF Gaming A15 RTX 4060,ASUS,portátiles,1049,Portátil gaming resistente con certificación militar buena autonomía y precio ajustado
+Zenbook 14 OLED 16 GB,ASUS,portátiles,999,Portátil ultraligero con pantalla OLED de colores muy precisos ideal para diseño y llevar a todas partes
+Pavilion 15 Core i5 16 GB,HP,portátiles,649,Portátil versátil para casa oficina y clases online con buena pantalla y teclado numérico
+Victus 15 RTX 4050,HP,portátiles,849,Portátil gaming asequible para jugar en 1080p y estudiar
+Nitro V 15 RTX 4050,Acer,portátiles,799,Portátil gaming económico con pantalla de 144 Hz para empezar a jugar en PC
+Katana 15 RTX 4060,MSI,portátiles,1099,Portátil gaming con teclado retroiluminado y gráfica potente para juegos y modelado 3D
+XPS 13 Snapdragon X Elite,Dell,portátiles,1399,Portátil premium ultrafino con gran autonomía y pantalla de alta resolución para trabajar en movilidad
+Chromebook Plus 514,Acer,portátiles,449,Portátil sencillo y rápido con ChromeOS para tareas escolares navegación y documentos en la nube
+Surface Laptop 7 13.8 pulgadas,Microsoft,portátiles,1199,Portátil elegante con pantalla táctil y funciones de inteligencia artificial de Windows Copilot+
+Mac mini M4 16 GB 256 GB,Apple,ordenadores de sobremesa,719,Ordenador de sobremesa muy pequeño y silencioso para oficina edición de fotos y programación
+iMac 24 M4 16 GB 256 GB,Apple,ordenadores de sobremesa,1599,Ordenador todo en uno con pantalla 4.5K ideal para casa estudio o recepción de oficina
+IdeaCentre AIO 24 Core i5,Lenovo,ordenadores de sobremesa,699,Ordenador todo en uno con pantalla integrada que ocupa poco espacio para familia y oficina
+PC Gaming Ryzen 5 7600 RX 7600 XT 16 GB,Byte & Filamento,ordenadores de sobremesa,1049,Ordenador montado en tienda para jugar en 1080p y 1440p con gráfica de 16 GB y SSD de 1 TB
+PC Gaming Ryzen 7 7800X3D RTX 4070 Super,Byte & Filamento,ordenadores de sobremesa,1899,Ordenador montado en tienda de gama alta para jugar en 1440p y 4K hacer streaming y trabajar con IA
+PC Oficina Core i5 16 GB SSD 512 GB,Byte & Filamento,ordenadores de sobremesa,549,Ordenador montado en tienda silencioso y fiable para oficina contabilidad y videollamadas
+SER5 Max Ryzen 7 mini PC,Beelink,ordenadores de sobremesa,399,Mini PC que cabe en la palma de la mano para casa centro multimedia o puesto de trabajo
+Radeon RX 7600 XT Pulse 16 GB,Sapphire,componentes de PC,339,Tarjeta gráfica para jugar en 1080p y 1440p con mucha memoria de vídeo
+GeForce RTX 4060 Dual 8 GB,ASUS,componentes de PC,309,Tarjeta gráfica eficiente con DLSS 3 para jugar en 1080p con poco consumo
+GeForce RTX 4070 Super Ventus 12 GB,MSI,componentes de PC,629,Tarjeta gráfica para jugar en 1440p con trazado de rayos y trabajar con inteligencia artificial
+Radeon RX 7800 XT 16 GB,PowerColor,componentes de PC,499,Tarjeta gráfica potente para jugar en 1440p con mucha memoria
+Ryzen 5 7600,AMD,componentes de PC,199,Procesador de 6 núcleos para equipos gaming y de trabajo con plataforma AM5
+Ryzen 7 7800X3D,AMD,componentes de PC,429,Procesador gaming de referencia con caché 3D V-Cache para el máximo rendimiento en juegos
+Core i5-14400F,Intel,componentes de PC,169,Procesador de 10 núcleos con muy buena relación calidad precio para jugar y trabajar
+990 PRO SSD NVMe 1 TB,Samsung,componentes de PC,119,Disco sólido muy rápido para que el ordenador arranque en segundos y los juegos carguen antes
+P3 Plus SSD NVMe 1 TB,Crucial,componentes de PC,69,Disco sólido NVMe económico para dar una segunda vida a un ordenador lento
+WD_BLACK SN770 SSD NVMe 1 TB,Western Digital,componentes de PC,79,Disco sólido rápido para gaming compatible también con portátiles
+BarraCuda disco duro 2 TB,Seagate,componentes de PC,69,Disco duro mecánico para guardar fotos vídeos y copias de seguridad
+FURY Beast DDR5 32 GB 6000 MHz,Kingston,componentes de PC,109,Ampliación de memoria RAM para que el ordenador no se ralentice con muchas aplicaciones abiertas
+Vengeance RGB DDR5 32 GB 6000 MHz,Corsair,componentes de PC,129,Memoria RAM con iluminación RGB para equipos gaming
+RM750e fuente de alimentación 750 W,Corsair,componentes de PC,99,Fuente modular eficiente y silenciosa con certificación 80 Plus Gold para equipos con gráfica dedicada
+MAG B650 Tomahawk WIFI,MSI,componentes de PC,209,Placa base AM5 con WiFi y buena alimentación para procesadores Ryzen 7000
+H5 Flow caja ATX,NZXT,componentes de PC,99,Caja de ordenador con buen flujo de aire y cristal templado para montar un PC gaming
+Hyper 212 Black disipador,Cooler Master,componentes de PC,39,Disipador de aire para procesador que baja la temperatura y el ruido
+MX Master 3S,Logitech,periféricos,109,Ratón inalámbrico ergonómico y silencioso para trabajar muchas horas con varios ordenadores
+G502 HERO,Logitech,periféricos,49,Ratón gaming con cable sensor preciso botones programables y pesos ajustables
+PRO X SUPERLIGHT 2,Logitech,periféricos,159,Ratón gaming inalámbrico ultraligero para juegos competitivos
+DeathAdder V3,Razer,periféricos,79,Ratón gaming ergonómico y ligero con sensor de alta precisión
+MX Keys S,Logitech,periféricos,119,Teclado inalámbrico retroiluminado silencioso y cómodo para escribir y programar
+K2 teclado mecánico,Keychron,periféricos,89,Teclado mecánico compacto inalámbrico compatible con Mac y Windows
+K70 RGB PRO,Corsair,periféricos,149,Teclado mecánico gaming con iluminación RGB y reposamuñecas
+Cloud III,HyperX,periféricos,99,Auriculares gaming cómodos con buen sonido y micrófono desmontable para jugar online
+Arctis Nova 1,SteelSeries,periféricos,59,Auriculares gaming ligeros y económicos compatibles con PC y consolas
+C920 HD Pro,Logitech,periféricos,69,Webcam Full HD con micrófono estéreo para videollamadas y clases online
+UltraGear 27GR75Q 27 pulgadas 1440p 165 Hz,LG,periféricos,249,Monitor gaming QHD con alta frecuencia de refresco y panel IPS
+Odyssey G5 27 pulgadas 1440p 165 Hz,Samsung,periféricos,269,Monitor gaming curvo con resolución QHD para juegos inmersivos
+24MR400 24 pulgadas Full HD,LG,periféricos,99,Monitor sencillo para oficina y estudio con panel IPS y modo de lectura
+GW2490 24 pulgadas Full HD,BenQ,periféricos,119,Monitor de oficina con cuidado de la vista sin parpadeo y filtro de luz azul
+A1 mini,Bambu Lab,impresoras 3D,229,Impresora 3D pequeña muy fácil de usar con calibración automática ideal para empezar a imprimir en casa
+A1 Combo con AMS lite,Bambu Lab,impresoras 3D,559,Impresora 3D multicolor que imprime piezas de hasta cuatro colores con calibración automática y cama grande
+P1S,Bambu Lab,impresoras 3D,699,Impresora 3D cerrada y rápida para imprimir materiales técnicos como ABS y PETG con menos olores
+X1 Carbon,Bambu Lab,impresoras 3D,1349,Impresora 3D profesional cerrada con lidar cámara y soporte para filamentos de fibra de carbono
+Kobra S1 Combo,Anycubic,impresoras 3D,599,Impresora 3D cerrada multicolor con estación ACE Pro que además seca el filamento
+Kobra 3 Combo,Anycubic,impresoras 3D,399,Impresora 3D multicolor económica con cambio automático de hasta cuatro colores
+Ender-3 V3 SE,Creality,impresoras 3D,199,Impresora 3D económica y fácil de montar con nivelación automática para aprender
+K1C,Creality,impresoras 3D,399,Impresora 3D rápida y cerrada con cámara IA y boquilla para filamentos con fibra de carbono
+K2 Plus Combo,Creality,impresoras 3D,1499,Impresora 3D de gran formato multicolor para piezas grandes de cosplay prototipos y producción
+Original Prusa MK4S,Prusa Research,impresoras 3D,1099,Impresora 3D fabricada en Europa muy fiable con gran comunidad y fácil de reparar
+Neptune 4 Pro,Elegoo,impresoras 3D,279,Impresora 3D rápida con Klipper y nivelación automática a buen precio
+Adventurer 5M,Flashforge,impresoras 3D,299,Impresora 3D rápida y sencilla con cambio rápido de boquilla para casa y aulas
+Saturn 4 Ultra 16K,Elegoo,impresoras 3D,499,Impresora de resina con detalle extremo ideal para miniaturas figuras y joyería
+Mars 5 Ultra,Elegoo,impresoras 3D,299,Impresora de resina compacta y rápida para miniaturas y figuras con mucho detalle
+Photon Mono M7 Pro,Anycubic,impresoras 3D,399,Impresora de resina con gran volumen y alta resolución para figuras detalladas
+PLA Basic 1 kg,Bambu Lab,filamentos y accesorios 3D,22,Bobina de PLA fácil de imprimir en muchos colores para piezas decorativas y prototipos
+PLA+ 1 kg,eSUN,filamentos y accesorios 3D,19,PLA mejorado más resistente a golpes para piezas decorativas y funcionales
+PolyTerra PLA 1 kg,Polymaker,filamentos y accesorios 3D,23,PLA con acabado mate de colores suaves para figuras y objetos decorativos
+PETG 1 kg,SUNLU,filamentos y accesorios 3D,18,Filamento resistente y algo flexible para piezas funcionales que soportan calor humedad y golpes
+TPU 95A 1 kg,eSUN,filamentos y accesorios 3D,29,Filamento elástico para fundas de móvil juntas ruedas y piezas que se doblan
+ABS 1 kg,eSUN,filamentos y accesorios 3D,21,Filamento técnico resistente al calor para piezas de coche y carcasas que necesita impresora cerrada
+Resina estándar 8K 1 kg,Elegoo,filamentos y accesorios 3D,29,Resina para impresoras de resina con mucho detalle para miniaturas y figuras
+FilaDryer S4,SUNLU,filamentos y accesorios 3D,79,Secador de filamento que elimina la humedad para evitar hilos burbujas y fallos de impresión
+Wash & Cure 3,Anycubic,filamentos y accesorios 3D,179,Estación de lavado y curado UV para terminar las piezas de resina
+Boquilla de acero endurecido 0.4 mm,Bambu Lab,filamentos y accesorios 3D,19,Boquilla resistente al desgaste para imprimir filamentos abrasivos con fibra de carbono o vidrio
+Kit de herramientas para impresión 3D,Creality,filamentos y accesorios 3D,25,Espátulas agujas de limpieza alicates y limas para el mantenimiento de la impresora y el acabado de piezas
+Placa PEI texturizada,Bambu Lab,filamentos y accesorios 3D,39,Cama magnética con buena adherencia que da un acabado texturizado a la cara inferior de las piezas
+Funda Tough Armor iPhone 16,Spigen,accesorios para móvil,29,Funda antigolpes con doble capa y soporte que protege el móvil de caídas
+Protector de pantalla GLAS.tR iPhone 16,Spigen,accesorios para móvil,19,Cristal templado que evita rayas y roturas en la pantalla del móvil
+Funda Galaxy S25 Silicone Case,Samsung,accesorios para móvil,29,Funda oficial de silicona suave al tacto para proteger el móvil del día a día
+Cargador Nexode 65 W USB-C,UGREEN,accesorios para móvil,39,Cargador compacto de varios puertos que carga el móvil la tablet y el portátil a la vez
+Cargador USB-C 25 W,Samsung,accesorios para móvil,19,Cargador rápido oficial para móviles Samsung
+Cargador MagSafe,Apple,accesorios para móvil,49,Cargador inalámbrico magnético que se pega a la parte trasera del iPhone
+PowerCore 10000,Anker,accesorios para móvil,25,Batería externa pequeña para cargar el móvil cuando estás fuera de casa
+Batería externa MagGo 10000,Anker,accesorios para móvil,69,Batería externa magnética que se pega al iPhone y lo carga sin cables
+AirPods 4,Apple,accesorios para móvil,149,Auriculares inalámbricos para iPhone cómodos para música llamadas y deporte
+AirPods Pro 2,Apple,accesorios para móvil,279,Auriculares inalámbricos con cancelación activa de ruido y audio espacial
+Galaxy Buds3 Pro,Samsung,accesorios para móvil,249,Auriculares inalámbricos con cancelación de ruido para móviles Samsung
+Redmi Buds 6 Active,Xiaomi,accesorios para móvil,19,Auriculares inalámbricos muy baratos para música y llamadas
+WH-1000XM5,Sony,accesorios para móvil,349,Auriculares de diadema con una de las mejores cancelaciones de ruido para viajar y concentrarse
+Easy One Touch 5 soporte de coche,iOttie,accesorios para móvil,29,Soporte para el coche que sujeta el móvil con una mano para usar el GPS mientras conduces
