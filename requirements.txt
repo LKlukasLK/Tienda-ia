@@ -1,0 +1,10 @@
+gradio>=6.0
+transformers>=5.0
+torch
+diffusers>=0.35
+trimesh
+accelerate
+sentencepiece
+protobuf>=6
+pandas
+numpy
